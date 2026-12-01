@@ -44,6 +44,17 @@ header img {
   width: 72px;
   height: 72px;
   border-radius: 16px;
+  flex-shrink: 0;
+}
+
+header div { min-width: 0; }
+
+h1, h2, h3, p { overflow-wrap: break-word; hyphens: auto; }
+
+@media (max-width: 480px) {
+  main { padding: 32px 16px 48px; }
+  header img { width: 56px; height: 56px; border-radius: 13px; }
+  h1 { font-size: 26px; }
 }
 
 h1 { font-size: 30px; line-height: 1.2; margin: 0; }
