@@ -1,0 +1,72 @@
+:root {
+  --hintergrund: #F4F6F9;
+  --flaeche: #FFFFFF;
+  --text: #111827;
+  --gedimmt: #566173;
+  --rahmen: #E4E8EE;
+  --akzent: #16A34A;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --hintergrund: #0E1116;
+    --flaeche: #161A21;
+    --text: #E8ECF3;
+    --gedimmt: #9AA4B4;
+    --rahmen: #1E2530;
+    --akzent: #4ADE80;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--hintergrund);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+header img {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+}
+
+h1 { font-size: 30px; line-height: 1.2; margin: 0; }
+h2 { font-size: 21px; margin: 36px 0 8px; }
+p, li { color: var(--text); }
+.untertitel { color: var(--gedimmt); margin: 4px 0 0; }
+.klein { color: var(--gedimmt); font-size: 14px; }
+
+a { color: var(--akzent); }
+
+.karte {
+  background: var(--flaeche);
+  border: 1px solid var(--rahmen);
+  border-radius: 14px;
+  padding: 4px 22px;
+  margin: 16px 0;
+}
+
+nav {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rahmen);
+  font-size: 15px;
+}
+
+nav a { margin-right: 18px; }
