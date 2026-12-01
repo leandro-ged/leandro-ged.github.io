@@ -49,7 +49,8 @@ header img {
 
 header div { min-width: 0; }
 
-h1, h2, h3, p { overflow-wrap: break-word; hyphens: auto; }
+h1, h2, h3, p { overflow-wrap: break-word; }
+h1 { hyphens: auto; }
 
 @media (max-width: 480px) {
   main { padding: 32px 16px 48px; }
